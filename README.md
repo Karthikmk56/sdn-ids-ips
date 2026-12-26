@@ -2,7 +2,7 @@
 
 An IDS/IPS for software-defined networks that detects hidden malicious flow rules by consistency-checking two views of the network against each other.
 
-**Kent State University, Computer Network Security, Spring 2026 · 2-member team**
+**Kent State University, Computer Network Security, Spring 2026**
 
 ## The problem
 A malicious SDN application can install flow rules directly on switches, hiding them from the controller. The controller's view of the network then looks clean while traffic is secretly manipulated.
